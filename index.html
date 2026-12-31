@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Google Results Opener</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #141d2c;
+      border: 1px solid #2e3b4e;
+      border-radius: 14px;
+      padding: 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: #f8fafc;
+    }
+    .meta {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 18px;
+      color: #38bdf8;
+    }
+    ul {
+      margin: 8px 0 0 20px;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Extension: Google Results Opener (v1.6.3) &middot; Last updated: December 31, 2026</div>
+
+    <h2>Overview</h2>
+    <p>
+      Google Results Opener respects your privacy. The extension does not collect, transmit, sell,
+      or share any personal data, browsing telemetry, or external analytics.
+    </p>
+
+    <h2>Local Storage Only</h2>
+    <p>
+      All data stays locally inside your browser using <code>chrome.storage.local</code> and
+      <code>sessionStorage</code>:
+    </p>
+    <ul>
+      <li>Cumulative and active opened tab counts</li>
+      <li>Normalized URLs of previously opened search results (to prevent duplicates and color visited titles)</li>
+      <li>Temporary auto-pagination state for the active search session</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>tabs:</strong> Used to open organic results in background tabs, avoid duplicate tabs, and update tab counters.</li>
+      <li><strong>storage:</strong> Used to save counts and visited URL history locally in your browser.</li>
+      <li><strong>Host access:</strong> Runs only on Google, Bing, DuckDuckGo, and Yahoo search result pages.</li>
+    </ul>
+
+    <h2>Third-Party Servers</h2>
+    <p>
+      This extension does not operate backend servers or send data to third parties. Links you open
+      load directly in your browser under those websites&rsquo; own policies.
+    </p>
+  </main>
+</body>
+</html>
